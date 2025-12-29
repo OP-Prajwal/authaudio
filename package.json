@@ -1,0 +1,37 @@
+{
+  "name": "authaudio",
+  "version": "1.0.0",
+  "description": "AI-powered audio authentication - detect fake vs real audio using deep learning",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node examples/node-example.js"
+  },
+  "keywords": [
+    "audio",
+    "deepfake",
+    "detection",
+    "ai",
+    "authentication",
+    "fake-audio",
+    "voice-detection",
+    "tensorflow",
+    "machine-learning"
+  ],
+  "author": "Prajwal",
+  "license": "MIT",
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.15.0",
+    "@tensorflow/tfjs-node": "^4.15.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/authaudio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/authaudio/issues"
+  }
+}
